@@ -1,0 +1,11 @@
+com\hgloreskill\SkillListener.class
+com\hgloreskill\DatabaseManager.class
+com\hgloreskill\HlsCommandExecutor.class
+com\hgloreskill\SkillPlaceholders.class
+com\hgloreskill\CooldownManager.class
+com\hgloreskill\Main.class
+com\hgloreskill\HlsTabCompleter.class
+com\hgloreskill\SkillFileLoader.class
+com\hgloreskill\StorageManager.class
+com\hgloreskill\ManaManager.class
+com\hgloreskill\SkillConfig.class

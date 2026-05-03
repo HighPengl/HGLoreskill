@@ -1,0 +1,14 @@
+name: HgLoreskill
+version: 1.0.1
+main: com.hgloreskill.Main
+api-version: "1.21"
+depend: [MythicMobs, PlaceholderAPI]
+commands:
+  hls:
+    description: HgLoreskill 主命令
+    usage: /hls <reload|mana>
+    aliases: [hgskill]
+permissions:
+  hgloreskill.admin:
+    description: 允许使用 HgLoreskill 管理命令
+    default: op
